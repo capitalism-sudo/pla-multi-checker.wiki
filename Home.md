@@ -15,8 +15,58 @@ Here are what the various sections mean:
 7) Bonus Round Pokemon - This is auto populated from the first round pokemon you get, select what shows up in the bonus round. It will either be an evolved form, or an all alpha form.
 8) Filters - These can be selected at any time after checking the seed, so you can filter out whatever you want.
 * Shiny or Alpha - This will display either shiny or alpha.
-* Shiny Only - Will display only shiny results. Can be used with the Alpha Only filter to show Shiny Alphas.
+* Shiny Only - Will display only shiny results. Can be used with the Alpha Only filter 
+to show Shiny Alphas.
 * Alpha Only - Will display only alpha results. Can be used with the Shiny Only filter to show Shiny Alphas.
 * Show Default Paths Only - When checked, this will only display results that do not involve multibattling. This is useful for pokemon that run away, as they cannot normally be multi battled. This can be used with Shiny Only and/or Alpha Only filters.
 9) Check MMO Seed - Click this when you're ready and it will get all of the paths for you.
 10) Results window - Results are displayed here.
+
+# Reading Your Results
+
+![results](https://user-images.githubusercontent.com/72461242/161104590-cc690755-3bd8-4319-8cee-363b94585615.png)
+
+This is what a typical results panel looks like. Here is how you can read the information.
+
+1) Sprite - This shows the species sprite. It will also display the shiny or normal sprite, depending on if this result is shiny or not.
+2) Species - This is the pokemon species. If there is a '-' in the name, that usually indicates form. For the most part, this is the Hisuian form of a pokemon, but in the case of Unown it is the letter of the alphabet it represents.
+3) Shiny or Alpha status - This shows whether the pokemon is Shiny or Not Shiny, as well as Alpha or Not Alpha. In this case, the pokemon is both Shiny and an Alpha.
+4) Path - This is the path you will follow to reach this target. See below for how paths work.
+5) Pokemon information - Information about the pokemon, such as gender, nature and IVs. IVs are hidden in PLA, but still exist.
+
+# How to Path
+
+A path is how you reach your given target. There are generally two paths:
+
+First Round - How you path to get the proper bonus round
+Bonus Round - How you path to reach the target.
+
+Note: Not all pokemon targets need a bonus round. The following is an example of a first round pokemon:
+
+![image](https://user-images.githubusercontent.com/72461242/161105517-1d04dba7-4804-4d0a-ad3a-7b30f9fa8173.png)
+
+However, for bonus round pokemon, there are several potential paths to follow:
+* First Round Path
+* Revisits
+* Bonus Round Path
+
+
+## First Round Path
+
+A first round path is represented by numbers inside of brackets. This is how many pokemon you will despawn at one time for each "step" of the path.
+
+![image](https://user-images.githubusercontent.com/72461242/161105775-d04179cd-fb32-454f-bf6a-b4360992d399.png)
+
+For this first round, your path is 1, 2, 3. That means despawn 1 pokemon at once, 2 pokemon at once, then 3 pokemon at once.
+
+### How to despawn multiple pokemon at once
+
+The only method to do so is by getting into a battle with multiple pokemon. A pokemon will despawn if you defeat it in battle, catch it, or it runs away. If your path says, for instance, 1, you can either catch or defeat it. If it says 2, you will need to get into a battle of at least 2v1, and defeat/catch 2 pokemon. If you end up in a battle with more than 2, you need to run after defeating 2, otherwise your path will be off.
+
+## Revisits
+
+Revisits are done by first following the first round path, then despawning pokemon until that number of pokemon are left on the field. Then, return to camp and then back to the MMO. You need to get at least 100y away from the spawns in order to trigger properly. In the example above, it says Revisit [3], which means that after you complete the first round path of [1,2,3], you would despawn pokemon until there are 3 left, then return to camp and back to the spawn. Note that sometimes a path will require multiple revisits. A revisit of [3,1] would require you to revisit with 3 left, catch 2, then revisit while there is only 1 pokemon left.
+
+## Bonus Round Path
+
+This functions exactly like the first round path. If a pokemon is listed as Init Spawn, like in the example above, it will show up when the horde appears. Otherwise, you will need to despawn pokemon in the bonus path to reach your target.
