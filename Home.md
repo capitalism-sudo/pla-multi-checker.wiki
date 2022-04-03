@@ -1,5 +1,22 @@
 # Getting Started
 
+# What you'll need
+
+You'll need the following:
+
+1. A switch with Nintendo Switch Online
+2. Access to Discord
+3. A computer and the EtumrepMMO/Alpha applications downloaded
+4. A Web Browser
+
+# How to Dump Pokemon
+
+You'll need to reach out to a sysbot on Discord. There's one in my discord, but there's also others out there. You specifically want one that's offering Pokemon Dumps. When you get to a server with one, find the correct channel and type "$dump" (without the quotes) to be put in the queue. From there, it will PM you a trade code. Connect with the trainer, and hover over each pokemon you want to dump. No need to actually trade. When done hovering over, quick out of the trade and the bot will PM you the dump files. Reset your game and you're good to get your seed!
+
+# Using the Seed Checker Tool
+
+## Checking an MMO seed
+
 When you first load the page, this is what you see:
 
 ![seedcheckerparts](https://user-images.githubusercontent.com/72461242/161102232-58bd1b51-99f9-4646-90e9-61904847e3c4.png)
@@ -22,7 +39,7 @@ to show Shiny Alphas.
 9) Check MMO Seed - Click this when you're ready and it will get all of the paths for you.
 10) Results window - Results are displayed here.
 
-# Reading Your Results
+### Reading Your Results
 
 ![results](https://user-images.githubusercontent.com/72461242/161104590-cc690755-3bd8-4319-8cee-363b94585615.png)
 
@@ -33,6 +50,8 @@ This is what a typical results panel looks like. Here is how you can read the in
 3) Shiny or Alpha status - This shows whether the pokemon is Shiny or Not Shiny, as well as Alpha or Not Alpha. In this case, the pokemon is both Shiny and an Alpha.
 4) Path - This is the path you will follow to reach this target. See below for how paths work.
 5) Pokemon information - Information about the pokemon, such as gender, nature and IVs. IVs are hidden in PLA, but still exist.
+
+## Using the Spawn Checker Tool
 
 # How to Path
 
