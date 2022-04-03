@@ -53,6 +53,23 @@ This is what a typical results panel looks like. Here is how you can read the in
 
 ## Using the Spawn Checker Tool
 
+Here is what you see when you load it up:
+
+![image](https://user-images.githubusercontent.com/72461242/161406951-1eedde41-a310-4222-8c71-cdca6069ba37.png)
+
+1) Input the seed you received from the etumrepAlpha tool here.
+2) Set the level of research you have. Remember, Shiny Charm includes level 10 research.
+3) These are various options for checking:
+* Static Alpha? - If the pokemon is a static alpha spawn, check this box. This will make sure it includes the 3 guaranteed perfect IVs in the calculations.
+* Spawn is Fixed Gender/Genderless? - If the pokemon has a fixed gender or is genderless, check this box. Otherwise, the natures may not be correct.
+4) Gender Ratio - This can be set after searching. It will change the Gender display on the results pane to reflect the proper ratio, so you know what the gender of the target will be.
+5) Click this button when all options are set and seed is inputted to begin calculation.
+6) This is the results area.
+
+### Reading Your Results
+
+The results pane will display a number of advances to the next shiny. For normal spawns, advancing time once will cause it to respawn. For static alphas,  you will need to advance 3 times in order to make it respawn. After you catch/kill/make it run, then camp again to advance time. Each time you do this is one advance.
+
 # How to Path
 
 A path is how you reach your given target. There are generally two paths:
